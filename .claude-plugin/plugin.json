@@ -1,0 +1,9 @@
+{
+  "name": "claude-sdb",
+  "version": "1.0.0",
+  "description": "/sdb — live Salesforce postcommit SDB environment table (release, CL, status) via the CTT MCP backend",
+  "author": {
+    "name": "Eviatar Yosef",
+    "email": "eyosef@salesforce.com"
+  }
+}
